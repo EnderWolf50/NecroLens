@@ -83,7 +83,13 @@ public static class DeepDungeonUtil
 
         var sheet = DataManager.GetExcelSheet<Lumina.Excel.Sheets.DeepDungeonItem>()!;
         var matches = sheet.Where(e => e.RowId is > 0 and < 23 or > 36)
-                           .Where(e => e.Singular.ToString().Contains(name, StringComparison.OrdinalIgnoreCase))
+                           .Where(e =>
+                           {
+                               var itemName = e.Singular.ToString();
+                               if (string.IsNullOrEmpty(itemName))
+                                   itemName = e.Name.ToString();
+                               return itemName.Contains(name, StringComparison.OrdinalIgnoreCase);
+                           })
                            .ToList();
 
         if (matches.Count > 1)
