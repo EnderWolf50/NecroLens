@@ -1,8 +1,8 @@
 {
     "Author": "Jukka",
     "Name": "NecroLens",
-    "Punchline": "真正的死靈法師總是了解深層迷宮……其他人只是用高科技！",
-    "Description": "深層迷宮輔助工具。怪物、仇恨、視覺與其他一切的雷達。",
+    "Punchline": "真正的死靈術士總是了解深層迷宮……其他人只是用高科技！",
+    "Description": "深層迷宮輔助工具。魔物、仇恨、視覺與其他一切的雷達。",
     "InternalName": "NecroLens",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,

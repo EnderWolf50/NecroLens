@@ -168,7 +168,7 @@
     </data>
     <data name="ConfigWindow_ESPTab_ShowAggroRange_Details" xml:space="preserve">
         <value>繪製視覺、接近與聲音範圍。
-聲音感知的怪物也會顯示判定範圍。</value>
+聲音感知的魔物也會顯示判定範圍。</value>
     </data>
     <data name="ConfigWindow_ESPTab_ShowAggroRange_Proximity_and_Sight" xml:space="preserve">
         <value>接近與視覺</value>
@@ -189,7 +189,7 @@
         <value>接近寶箱時，會出現一個淺色圓圈，標示可開啟的最大距離。</value>
     </data>
     <data name="ConfigWindow_ESPTab_HighlightObjects" xml:space="preserve">
-        <value>接近時醒目顯示以下物件：</value>
+        <value>接近時標示以下物件：</value>
     </data>
     <data name="ConfigWindow_ESPTab_HighlightObjects_TreasureChests" xml:space="preserve">
         <value>寶箱</value>
@@ -226,7 +226,7 @@
         <value>實驗性</value>
     </data>
     <data name="ConfigWindow_GeneralTab_EnableOverlay_Details" xml:space="preserve">
-        <value>繪製 ESP 覆蓋層，顯示寶箱、怪物的位置與所有仇恨範圍。
+        <value>繪製 ESP 覆蓋層，顯示寶箱、魔物的位置與所有仇恨範圍。
 可在 ESP 設定中設定要顯示的所有內容。
 重要：ESP 只能顯示遊戲繪製距離內的物件。
 此限制是固定的，無法變更！</value>
@@ -237,7 +237,7 @@
     <data name="ConfigWindow_GeneralTab_OpenChests_Details" xml:space="preserve">
         <value>實驗性功能
 進入互動範圍後自動為你開啟寶箱。
-預設不會開啟可能是擬態怪的寶箱！
+預設不會開啟本樓層區間中可能是擬態怪的寶箱！
 
 此功能可能導致你的角色卡在寶箱旁！
 發生這種情況時，請停用此功能。</value>
