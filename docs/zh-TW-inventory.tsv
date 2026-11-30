@@ -13,9 +13,9 @@ b7fc61a2b1	NecroLens/Data/Strings.resx	152	translate	P1	Open unsafe chests		開�
 2c469dad4b	NecroLens/Data/Strings.resx	155	translate	P1	Even open chests which can be Mimics on the current floor	Mimic=擬態怪#BNpcName:2566:0	即使目前樓層的寶箱可能是擬態怪也開啟	
 3b3592ed58	NecroLens/Data/Strings.resx	158	translate	P1	NecroLens Configuration		NecroLens 設定	
 9de1b497a4	NecroLens/Data/Strings.resx	161	translate	P1	Show Player Dot	Player=玩家#Addon:973:0	顯示玩家圓點	
-2396475ac9	NecroLens/Data/Strings.resx	164	translate	P1	A little dot showing your hit box.		顯示你判定範圍的小圓點。	glossary: hit box=判定範圍
-751aabc34e	NecroLens/Data/Strings.resx	167	translate	P1	Show aggro range		顯示仇恨範圍	glossary: aggro=仇恨
-d5ddf58139	NecroLens/Data/Strings.resx	170	translate	P1	Draw sight-, proximity- and sound-range.\nSound Mobs will also have hit box.	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0	繪製視覺、接近與聲音範圍。\n聲音感知的怪物也會顯示判定範圍。	glossary: hit box=判定範圍
+2396475ac9	NecroLens/Data/Strings.resx	164	translate	P1	A little dot showing your hit box.	hit box=判定範圍#glossary	顯示你判定範圍的小圓點。	glossary: hit box=判定範圍
+751aabc34e	NecroLens/Data/Strings.resx	167	translate	P1	Show aggro range	aggro=仇恨#glossary	顯示仇恨範圍	glossary: aggro=仇恨
+d5ddf58139	NecroLens/Data/Strings.resx	170	translate	P1	Draw sight-, proximity- and sound-range.\nSound Mobs will also have hit box.	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0;hit box=判定範圍#glossary	繪製視覺、接近與聲音範圍。\n聲音感知的怪物也會顯示判定範圍。	glossary: hit box=判定範圍
 30bc04d27a	NecroLens/Data/Strings.resx	174	translate	P1	Proximity and Sight		接近與視覺	
 ecd0b36b9a	NecroLens/Data/Strings.resx	177	translate	P1	Sound		聲音	
 4742091283	NecroLens/Data/Strings.resx	180	translate	P1	Show Arrow on Patrol		為巡邏怪物顯示箭頭	
@@ -24,17 +24,17 @@ c55f2dcf42	NecroLens/Data/Strings.resx	186	translate	P1	Show interaction range f
 79ffc608a7	NecroLens/Data/Strings.resx	189	translate	P1	Once you approach a treasure coffer a light circle shows up the maximum distance to open.	Treasure Coffer=寶箱#Addon:395:0	接近寶箱時，會出現一個淺色圓圈，標示可開啟的最大距離。	
 babef3c78c	NecroLens/Data/Strings.resx	192	translate	P1	Highlight the following objects once near:		接近時醒目顯示以下物件：	
 74c3a34d4b	NecroLens/Data/Strings.resx	195	translate	P1	Treasure Chests	Treasure Coffer=寶箱#Addon:395:0	寶箱	
-27ce7c0cf3	NecroLens/Data/Strings.resx	198	translate	P1	Passage		傳送點	glossary: passage=傳送點 (Cairn/Beacon of Passage across deep dungeons)
-f009ac887e	NecroLens/Data/Strings.resx	201	translate	P1	Show the following treasure coffers in the overlay:	Treasure Coffer=寶箱#Addon:395:0	在覆蓋層中顯示以下寶箱：	glossary: overlay=覆蓋層
+27ce7c0cf3	NecroLens/Data/Strings.resx	198	translate	P1	Passage	passage=傳送點#glossary	傳送點	glossary: passage=傳送點 (Cairn/Beacon of Passage across deep dungeons)
+f009ac887e	NecroLens/Data/Strings.resx	201	translate	P1	Show the following treasure coffers in the overlay:	Treasure Coffer=寶箱#Addon:395:0;overlay=覆蓋層#glossary	在覆蓋層中顯示以下寶箱：	glossary: overlay=覆蓋層
 d3d422184d	NecroLens/Data/Strings.resx	204	translate	P1	Bronze Chests	!Bronze=青銅#Addon:14894:0;Bronze Coffer=銅寶箱#Addon:10422:0	銅寶箱	
 e9378653bc	NecroLens/Data/Strings.resx	207	translate	P1	Silver Chests	Silver Coffer=銀寶箱#Addon:10421:0	銀寶箱	
 8b4949841b	NecroLens/Data/Strings.resx	210	translate	P1	Gold Chests	Gold Coffer=金寶箱#Addon:10420:0	金寶箱	
 b7c69a2a52	NecroLens/Data/Strings.resx	213	translate	P1	Accursed Hoards	Accursed Hoard=埋藏的寶藏#EObjName:2007543:0	埋藏的寶藏	
 0059e37b1b	NecroLens/Data/Strings.resx	216	translate	P1	Automatically open in DeepDungeon	DeepDungeon=深層迷宮#Addon:2304:0	在深層迷宮中自動開啟	
 c19f90ca74	NecroLens/Data/Strings.resx	219	translate	P1	Opens the Main window when you enter a DeepDungeon.\nIt shows some handy information and quick access to Settings.	DeepDungeon=深層迷宮#Addon:2304:0	進入深層迷宮時開啟主視窗。\n主視窗會顯示一些實用資訊，並可快速進入設定。	
-bb60449e82	NecroLens/Data/Strings.resx	223	translate	P1	Enable ESP Overlay		啟用 ESP 覆蓋層	glossary: overlay=覆蓋層
+bb60449e82	NecroLens/Data/Strings.resx	223	translate	P1	Enable ESP Overlay	overlay=覆蓋層#glossary	啟用 ESP 覆蓋層	glossary: overlay=覆蓋層
 3615cc85ad	NecroLens/Data/Strings.resx	226	translate	P1	EXPERIMENTAL		實驗性	
-c374e81430	NecroLens/Data/Strings.resx	229	translate	P1	Draws the ESP overlay showing the positions of Chests, Mobs and all aggro ranges.\nYou can configure everything you want to see under ESP Settings.\nImportant: The ESP can only show objects in the games render distance.\nThis is fixed and CAN NOT be changed!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	繪製 ESP 覆蓋層，顯示寶箱、怪物的位置與所有仇恨範圍。\n可在 ESP 設定中設定要顯示的所有內容。\n重要：ESP 只能顯示遊戲繪製距離內的物件。\n此限制是固定的，無法變更！	
+c374e81430	NecroLens/Data/Strings.resx	229	translate	P1	Draws the ESP overlay showing the positions of Chests, Mobs and all aggro ranges.\nYou can configure everything you want to see under ESP Settings.\nImportant: The ESP can only show objects in the games render distance.\nThis is fixed and CAN NOT be changed!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;overlay=覆蓋層#glossary;aggro=仇恨#glossary	繪製 ESP 覆蓋層，顯示寶箱、怪物的位置與所有仇恨範圍。\n可在 ESP 設定中設定要顯示的所有內容。\n重要：ESP 只能顯示遊戲繪製距離內的物件。\n此限制是固定的，無法變更！	
 387b79ff9e	NecroLens/Data/Strings.resx	235	translate	P1	Enable OpenChests		啟用開啟寶箱	
 b3d195d64f	NecroLens/Data/Strings.resx	238	translate	P1	EXPERIMENTAL FEATURE\nAutomatically opens chest for you once you're in interaction range.\nBy default it will NOT open chests which can be Mimics this set!\n\nThis feature can cause your character being stuck next to a chest!\nIf this happens disable this feature.	Mimic=擬態怪#BNpcName:2566:0	實驗性功能\n進入互動範圍後自動為你開啟寶箱。\n預設不會開啟可能是擬態怪的寶箱！\n\n此功能可能導致你的角色卡在寶箱旁！\n發生這種情況時，請停用此功能。	
 1572b4887e	NecroLens/Data/Strings.resx	246	translate	P1	Opens the main window.		開啟主視窗。	
@@ -43,7 +43,7 @@ d907052c1e	NecroLens/Data/Strings.resx	249	translate	P1	Opens the configuration.
 89e7e3d76d	NecroLens/Data/Strings.resx	255	translate	P1	Active		作用中	
 1f1990c74e	NecroLens/Data/Strings.resx	258	translate	P1	Visible		可見	
 6241613e81	NecroLens/Data/Strings.resx	261	translate	P1	Inactive		未作用	
-5a7c8bc01f	NecroLens/Data/Strings.resx	264	translate	P1	Passage:		傳送點：	glossary: passage=傳送點
+5a7c8bc01f	NecroLens/Data/Strings.resx	264	translate	P1	Passage:	passage=傳送點#glossary	傳送點：	glossary: passage=傳送點
 2534a6587e	NecroLens/Data/Strings.resx	267	translate	P1	Open		開啟	
 4579ba6d1d	NecroLens/Data/Strings.resx	270	translate	P1	Closed	!Closed=關閉申請#Addon:102652:0	關閉	
 0093bedd6d	NecroLens/Data/Strings.resx	273	translate	P1	Times:		時間：	
@@ -57,7 +57,7 @@ d907052c1e	NecroLens/Data/Strings.resx	249	translate	P1	Opens the configuration.
 b0b2738137	NecroLens/Data/Strings.resx	297	translate	P1	Fortune	Fortune=運氣上升#DeepDungeonItem:9:9	運氣上升	suffix of Pomander of Fortune
 cf8a7ca299	NecroLens/Data/Strings.resx	300	translate	P1	Floor: {0}	Floor=層#Addon:10405:0	層數：{0}	
 35b01addc2	NecroLens/Data/Strings.resx	303	translate	P1	Respawns: {0}		重生：{0}	
-3d143aa865	NecroLens/Data/Strings.resx	306	translate	P1	Show Aggro		顯示仇恨	glossary: aggro=仇恨
+3d143aa865	NecroLens/Data/Strings.resx	306	translate	P1	Show Aggro	aggro=仇恨#glossary	顯示仇恨	glossary: aggro=仇恨
 64acb58eca	NecroLens/Data/Strings.resx	309	translate	P1	Open Chests		開啟寶箱	
 49881350c1	NecroLens/Data/Strings.resx	312	translate	P1	Toggle Open Chests respecting your settings.\n\nIMPORTANT:\nIf you're stuck near a chest and cant move anymore disable this option!		依你的設定切換開啟寶箱。\n\n重要：\n如果你卡在寶箱附近無法再移動，請停用此選項！	
 3038ddc3d5	NecroLens/Data/Strings.resx	318	translate	P1	Landmine	Landmine=地雷#Action:6275:0	地雷	
@@ -140,12 +140,12 @@ bbc50199a0	NecroLens/NecroLens.cs	49	internal-id	-	de
 b294e9fb2f	NecroLens/NecroLens.cs	50	internal-id	-	ja			
 4823241d7e	NecroLens/NecroLens.cs	51	internal-id	-	en			
 1cbac2128b	NecroLens/NecroLens.json	4	hardcoded	P0	A true Necromancer always know the DeepDungeon ... everyone else just uses a high tech!	DeepDungeon=深層迷宮#Addon:2304:0	真正的死靈法師總是了解深層迷宮……其他人只是用高科技！	
-f823afa31c	NecroLens/NecroLens.json	5	hardcoded	P0	DeepDungeon Helper. Radar for Mobs, Aggro, Sight and everything else.	DeepDungeon=深層迷宮#Addon:2304:0	深層迷宮輔助工具。怪物、仇恨、視覺與其他一切的雷達。	glossary: aggro=仇恨
+f823afa31c	NecroLens/NecroLens.json	5	hardcoded	P0	DeepDungeon Helper. Radar for Mobs, Aggro, Sight and everything else.	DeepDungeon=深層迷宮#Addon:2304:0;aggro=仇恨#glossary	深層迷宮輔助工具。怪物、仇恨、視覺與其他一切的雷達。	glossary: aggro=仇恨
 1b9ec323b6	NecroLens/PluginCommands.cs	11	preserve	-	/necrolens			
 6a613e6f20	NecroLens/PluginCommands.cs	18	preserve	-	/necrolenscfg			
 c4b53bb0c0	NecroLens/PluginCommands.cs	25	preserve	-	/openchest			
 eb108f3708	NecroLens/PluginCommands.cs	32	preserve	-	/pomander			
-318f17c8f7	NecroLens/PluginCommands.cs	35	translate	P0	Try to use the pomander with given name		嘗試使用指定名稱的魔陶器	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+318f17c8f7	NecroLens/PluginCommands.cs	35	translate	P0	Try to use the pomander with given name	pomander=魔陶器#glossary	嘗試使用指定名稱的魔陶器	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
 95b8a7968a	NecroLens/PluginCommands.cs	42	preserve	-	/necrolens			
 facf99744b	NecroLens/PluginCommands.cs	43	preserve	-	/necrolenscfg			
 0fb6205d6a	NecroLens/PluginCommands.cs	44	preserve	-	/openchest			
@@ -155,7 +155,7 @@ b5b9c31871	NecroLens/Service/DeepDungeonService.cs	40	internal-id	-	E8 ?? ?? ?? 
 0bf9b3f8c2	NecroLens/Service/DeepDungeonService.cs	91	log	-	Entering ContentID {0}			
 5f5f21a309	NecroLens/Service/DeepDungeonService.cs	114	log	-	ContentID {0} - Exiting			
 6c322ca331	NecroLens/Service/DeepDungeonService.cs	129	log	-	Failsafe exit			
-573df1ba8b	NecroLens/Service/DeepDungeonService.cs	267	translate	P0	Using found pomander: {0}		使用找到的魔陶器：{0}	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+573df1ba8b	NecroLens/Service/DeepDungeonService.cs	267	translate	P0	Using found pomander: {0}	pomander=魔陶器#glossary	使用找到的魔陶器：{0}	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
 86eb9dab8c	NecroLens/Service/DeepDungeonService.cs	268	preserve	-	DeepDungeonStatus			
 d703843657	NecroLens/Service/DeepDungeonService.cs	273	preserve	-	DeepDungeonStatus			
 dadab8cdf2	NecroLens/Service/DeepDungeonService.cs	277	preserve	-	DeepDungeonStatus			
@@ -219,8 +219,8 @@ a8072fe2b8	NecroLens/util/DeepDungeonUtil.cs	12	preserve	-	PatternIsRedundant
 7a9494fe59	NecroLens/util/DeepDungeonUtil.cs	13	preserve	-	InconsistentNaming			
 8e4cd678d0	NecroLens/util/DeepDungeonUtil.cs	30	translate	P0	Can only be used in DeepDungeon	DeepDungeon=深層迷宮#Addon:2304:0	只能在深層迷宮中使用	
 93860a2115	NecroLens/util/DeepDungeonUtil.cs	43	translate	P0	Unable to use: Item Penalty active	Item Penalty=禁止使用道具#Status:1094:0	無法使用：禁止使用道具生效中	
-2b4c3ab1bb	NecroLens/util/DeepDungeonUtil.cs	68	translate	P0	Unable to use: Pomander not usable in current Deep Dungeon	Deep Dungeon=深層迷宮#Addon:2304:0	無法使用：此魔陶器無法在目前的深層迷宮中使用	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
-f7a053d5f7	NecroLens/util/DeepDungeonUtil.cs	80	translate	P0	Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'		請指定魔陶器名稱，例如 '/pomander Safety'，也可以只輸入名稱的一部分，例如 '/pomander saf'	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+2b4c3ab1bb	NecroLens/util/DeepDungeonUtil.cs	68	translate	P0	Unable to use: Pomander not usable in current Deep Dungeon	Deep Dungeon=深層迷宮#Addon:2304:0;pomander=魔陶器#glossary	無法使用：此魔陶器無法在目前的深層迷宮中使用	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+f7a053d5f7	NecroLens/util/DeepDungeonUtil.cs	80	translate	P0	Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'	pomander=魔陶器#glossary	請指定魔陶器名稱，例如 '/pomander Safety'，也可以只輸入名稱的一部分，例如 '/pomander saf'	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
 c8f692508a	NecroLens/util/DeepDungeonUtil.cs	97	translate	P0	Multiple matches found for '{0}' please be more specific.		找到多個符合 '{0}' 的結果，請輸入更精確的名稱。	
 c503a1ad00	NecroLens/util/DeepDungeonUtil.cs	104	translate	P0	No matches found for '{0}'.		找不到符合 '{0}' 的結果。	
 7f5443a9c4	NecroLens/util/DeepDungeonUtil.cs	135	preserve	-	[NecroLens] 			
