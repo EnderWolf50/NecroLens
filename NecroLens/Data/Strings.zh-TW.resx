@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+    <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+    <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+    <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+    <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+    <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+    <data name="ConfigWindow_Tab_General" xml:space="preserve">
+        <value>一般</value>
+    </data>
+    <data name="ConfigWindow_Tab_ESPSettings" xml:space="preserve">
+        <value>ESP 設定</value>
+    </data>
+    <data name="ConfigWindow_Tab_Chests" xml:space="preserve">
+        <value>寶箱</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenChests" xml:space="preserve">
+        <value>開啟寶箱</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenChests_Details" xml:space="preserve">
+        <value>進入互動範圍後自動為你開啟寶箱。
+插件對每個寶箱只會嘗試開啟一次！</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenFollowingChests" xml:space="preserve">
+        <value>開啟以下寶箱：</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenFollowingChests_Bronze" xml:space="preserve">
+        <value>青銅</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenFollowingChests_Silver" xml:space="preserve">
+        <value>白銀</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenFollowingChests_Gold" xml:space="preserve">
+        <value>黃金</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenFollowingChests_Hoards" xml:space="preserve">
+        <value>埋藏的寶藏</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenUnsafeChests" xml:space="preserve">
+        <value>開啟不安全的寶箱</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenUnsafeChests_Details" xml:space="preserve">
+        <value>即使目前樓層的寶箱可能是擬態怪也開啟</value>
+    </data>
+    <data name="ConfigWindow_Title" xml:space="preserve">
+        <value>NecroLens 設定</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowPlayerDot" xml:space="preserve">
+        <value>顯示玩家圓點</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowPlayerDot_Details" xml:space="preserve">
+        <value>顯示你判定範圍的小圓點。</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowAggroRange" xml:space="preserve">
+        <value>顯示仇恨範圍</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowAggroRange_Details" xml:space="preserve">
+        <value>繪製視覺、接近與聲音範圍。
+聲音感知的怪物也會顯示判定範圍。</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowAggroRange_Proximity_and_Sight" xml:space="preserve">
+        <value>接近與視覺</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowAggroRange_Sound" xml:space="preserve">
+        <value>聲音</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowPatrolArrow" xml:space="preserve">
+        <value>為巡邏怪物顯示箭頭</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowPatrolArrow_Details" xml:space="preserve">
+        <value>繪製指向移動方向的箭頭。</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowCofferInteractionRange" xml:space="preserve">
+        <value>顯示寶箱的互動範圍</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_ShowCofferInteractionRange_Details" xml:space="preserve">
+        <value>接近寶箱時，會出現一個淺色圓圈，標示可開啟的最大距離。</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightObjects" xml:space="preserve">
+        <value>接近時醒目顯示以下物件：</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightObjects_TreasureChests" xml:space="preserve">
+        <value>寶箱</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightObjects_Passage" xml:space="preserve">
+        <value>傳送點</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightTreasureChests" xml:space="preserve">
+        <value>在覆蓋層中顯示以下寶箱：</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightTreasureChests_Bronze" xml:space="preserve">
+        <value>銅寶箱</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightTreasureChests_Silver" xml:space="preserve">
+        <value>銀寶箱</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightTreasureChests_Gold" xml:space="preserve">
+        <value>金寶箱</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightTreasureChests_Hoards" xml:space="preserve">
+        <value>埋藏的寶藏</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_AutomaticallyOpen" xml:space="preserve">
+        <value>在深層迷宮中自動開啟</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_AutomaticallyOpen_Details" xml:space="preserve">
+        <value>進入深層迷宮時開啟主視窗。
+主視窗會顯示一些實用資訊，並可快速進入設定。</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_EnableOverlay" xml:space="preserve">
+        <value>啟用 ESP 覆蓋層</value>
+    </data>
+    <data name="ConfigWindow_ChestsTab_OpenChests_EXPERIMENTAL" xml:space="preserve">
+        <value>實驗性</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_EnableOverlay_Details" xml:space="preserve">
+        <value>繪製 ESP 覆蓋層，顯示寶箱、怪物的位置與所有仇恨範圍。
+可在 ESP 設定中設定要顯示的所有內容。
+重要：ESP 只能顯示遊戲繪製距離內的物件。
+此限制是固定的，無法變更！</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_OpenChests" xml:space="preserve">
+        <value>啟用開啟寶箱</value>
+    </data>
+    <data name="ConfigWindow_GeneralTab_OpenChests_Details" xml:space="preserve">
+        <value>實驗性功能
+進入互動範圍後自動為你開啟寶箱。
+預設不會開啟可能是擬態怪的寶箱！
+
+此功能可能導致你的角色卡在寶箱旁！
+發生這種情況時，請停用此功能。</value>
+    </data>
+    <data name="PluginCommands_OpenOverlay_Help" xml:space="preserve">
+        <value>開啟主視窗。</value>
+    </data>
+    <data name="PluginCommands_OpenConfig_Help" xml:space="preserve">
+        <value>開啟設定。</value>
+    </data>
+    <data name="MainWindow_TrapStatus_Title" xml:space="preserve">
+        <value>陷阱：</value>
+    </data>
+    <data name="MainWindow_TrapStatus_Active" xml:space="preserve">
+        <value>作用中</value>
+    </data>
+    <data name="MainWindow_TrapStatus_Visible" xml:space="preserve">
+        <value>可見</value>
+    </data>
+    <data name="MainWindow_TrapStatus_Inactive" xml:space="preserve">
+        <value>未作用</value>
+    </data>
+    <data name="MainWindow_PassageStatus_Title" xml:space="preserve">
+        <value>傳送點：</value>
+    </data>
+    <data name="MainWindow_PassageStatus_Open" xml:space="preserve">
+        <value>開啟</value>
+    </data>
+    <data name="MainWindow_PassageStatus_Closed" xml:space="preserve">
+        <value>關閉</value>
+    </data>
+    <data name="MainWindow_TimeSet_Title" xml:space="preserve">
+        <value>時間：</value>
+    </data>
+    <data name="MainWindow_NextFloorMark_ActiveNextFloor" xml:space="preserve">
+        <value>下一層生效</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Title" xml:space="preserve">
+        <value>本層效果：</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Affluence" xml:space="preserve">
+        <value>寶箱增加</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Flight" xml:space="preserve">
+        <value>減少敵人</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Alteration" xml:space="preserve">
+        <value>改變敵人</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Safety" xml:space="preserve">
+        <value>咒印解除</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Sight" xml:space="preserve">
+        <value>全景</value>
+    </data>
+    <data name="MainWindow_CurrentFloorEffects_Fortune" xml:space="preserve">
+        <value>運氣上升</value>
+    </data>
+    <data name="MainWindow_Floor" xml:space="preserve">
+        <value>層數：{0}</value>
+    </data>
+    <data name="MainWindow_Respawns" xml:space="preserve">
+        <value>重生：{0}</value>
+    </data>
+    <data name="MainWindow_ShowAggro" xml:space="preserve">
+        <value>顯示仇恨</value>
+    </data>
+    <data name="MainWindow_OpenChests" xml:space="preserve">
+        <value>開啟寶箱</value>
+    </data>
+    <data name="MainWindow_OpenChests_Help" xml:space="preserve">
+        <value>依你的設定切換開啟寶箱。
+
+重要：
+如果你卡在寶箱附近無法再移動，請停用此選項！</value>
+    </data>
+    <data name="Traps_Landmine" xml:space="preserve">
+        <value>地雷</value>
+    </data>
+    <data name="Traps_Luring_Trap" xml:space="preserve">
+        <value>誘餌陷阱</value>
+    </data>
+    <data name="Traps_Enfeebling_Trap" xml:space="preserve">
+        <value>弱化陷阱</value>
+    </data>
+    <data name="Traps_Impeding_Trap" xml:space="preserve">
+        <value>妨礙陷阱</value>
+    </data>
+    <data name="Traps_Toad_Trap" xml:space="preserve">
+        <value>蛙變陷阱</value>
+    </data>
+    <data name="Traps_Odder_Trap" xml:space="preserve">
+        <value>獺獺陷阱</value>
+    </data>
+    <data name="Traps_Owlet_Trap" xml:space="preserve">
+        <value>貓頭小鷹陷阱</value>
+    </data>
+    <data name="Chest_Accursed_Hoard" xml:space="preserve">
+        <value>埋藏的寶藏</value>
+    </data>
+    <data name="Chest_Bronze_Chest" xml:space="preserve">
+        <value>銅寶箱</value>
+    </data>
+    <data name="Chest_Silver_Chest" xml:space="preserve">
+        <value>銀寶箱</value>
+    </data>
+    <data name="Chest_Gold_Chest" xml:space="preserve">
+        <value>金寶箱</value>
+    </data>
+    <data name="Chest_Mimic" xml:space="preserve">
+        <value>擬態怪</value>
+    </data>
+    <data name="Traps_Unknown" xml:space="preserve">
+        <value>陷阱</value>
+    </data>
+    <data name="PluginCommands_OpenChest_Help" xml:space="preserve">
+        <value>嘗試開啟你附近的寶箱。</value>
+    </data>
+    <data name="MainWindow_OpenChestButton_Help" xml:space="preserve">
+        <value>嘗試開啟離你最近的寶箱。</value>
+    </data>
+    <data name="ConfigWindow_Tab_Extras" xml:space="preserve">
+        <value>其他</value>
+    </data>
+    <data name="ConfigWindow_ExtrasTab_ShowDebugInformation" xml:space="preserve">
+        <value>顯示除錯資訊</value>
+    </data>
+    <data name="ConfigWindow_ExtrasTab_ShowDebugInformation_Details" xml:space="preserve">
+        <value>顯示各元素的編號。
+提交錯誤回報前請開啟此選項。
+這能幫助我更快找出問題。</value>
+    </data>
+    <data name="ConfigWindow_ESPTab_HighlightObjects_Votife" xml:space="preserve">
+        <value>殘跡</value>
+    </data>
+    <data name="Traps_Fae_Trap" xml:space="preserve">
+        <value>妖精陷阱</value>
+    </data>
+    <data name="ConfigWindow_Language" xml:space="preserve">
+        <value>語言：</value>
+    </data>
+    <data name="ConfigWindow_Language_en" xml:space="preserve">
+        <value>英語</value>
+    </data>
+    <data name="ConfigWindow_Language_de" xml:space="preserve">
+        <value>德語</value>
+    </data>
+    <data name="ConfigWindow_Language_fr" xml:space="preserve">
+        <value>法語</value>
+    </data>
+    <data name="ConfigWindow_Language_ja" xml:space="preserve">
+        <value>日語</value>
+    </data>
+    <data name="ConfigWindow_Language_ko" xml:space="preserve">
+        <value>韓語</value>
+    </data>
+    <data name="ConfigWindow_Language_zh" xml:space="preserve">
+        <value>中文</value>
+    </data>
+    <data name="ConfigWindow_Language_default" xml:space="preserve">
+        <value>用戶端語言</value>
+    </data>
+</root>

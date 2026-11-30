@@ -1,0 +1,16 @@
+{
+  "Absolutely no information linking to any players or accounts will be collected.": "絕不會收集任何可連結到玩家或帳號的資訊。",
+  "Can only be used in DeepDungeon": "只能在深層迷宮中使用",
+  "Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'": "請指定魔陶器名稱，例如 '/pomander Safety'，也可以只輸入名稱的一部分，例如 '/pomander saf'",
+  "Help me improve NecroLens by enabling data collection.\n": "啟用資料收集，幫助我改進 NecroLens。\n",
+  "It contains only enemy and object id's and names per floor and a 'party-id' for separation.\n\n": "其中只包含每層的敵人與物件 ID、名稱，以及用於區分的 'party-id'。\n\n",
+  "Multiple matches found for '{0}' please be more specific.": "找到多個符合 '{0}' 的結果，請輸入更精確的名稱。",
+  "No matches found for '{0}'.": "找不到符合 '{0}' 的結果。",
+  "Opt-In Data Collection": "選擇加入資料收集",
+  "This will send information about every enemy and some other objects anonymously to my server.\n": "這會將每個敵人與部分其他物件的資訊匿名傳送到我的伺服器。\n",
+  "Try to use the pomander with given name": "嘗試使用指定名稱的魔陶器",
+  "Unable to use: Item Penalty active": "無法使用：禁止使用道具生效中",
+  "Unable to use: Pomander not usable in current Deep Dungeon": "無法使用：此魔陶器無法在目前的深層迷宮中使用",
+  "Using found pomander: {0}": "使用找到的魔陶器：{0}",
+  "Want to help with localization?": "想協助在地化嗎？"
+}

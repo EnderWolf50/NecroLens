@@ -27,7 +27,7 @@ public static class DeepDungeonUtil
 
         if (!usable)
         {
-            PrintChatMessage($"Can only be used in DeepDungeon");
+            PrintChatMessage(Loc.T("Can only be used in DeepDungeon"));
             return false;
         }
 
@@ -40,7 +40,7 @@ public static class DeepDungeonUtil
 
         if (!usable)
         {
-            PrintChatMessage($"Unable to use: Item Penalty active");
+            PrintChatMessage(Loc.T("Unable to use: Item Penalty active"));
             return false;
         }
 
@@ -65,7 +65,7 @@ public static class DeepDungeonUtil
 
         if (!usable)
         {
-            PrintChatMessage($"Unable to use: Pomander not usable in current Deep Dungeon");
+            PrintChatMessage(Loc.T("Unable to use: Pomander not usable in current Deep Dungeon"));
             return false;
         }
 
@@ -77,7 +77,7 @@ public static class DeepDungeonUtil
         pomander = default;
         if (name.IsNullOrEmpty())
         {
-            PrintChatMessage($"Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'");
+            PrintChatMessage(Loc.T("Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'"));
             return false;
         }
 
@@ -94,14 +94,14 @@ public static class DeepDungeonUtil
 
         if (matches.Count > 1)
         {
-            PrintChatMessage($"Multiple matches found for '{name}' please be more specific.");
+            PrintChatMessage(Loc.F("Multiple matches found for '{0}' please be more specific.", name));
         }
         else if (!matches.Any())
         {
             // Nothing found? Try match with enum
             if (!Enum.TryParse(name, true, out pomander))
             {
-                PrintChatMessage($"No matches found for '{name}'.");
+                PrintChatMessage(Loc.F("No matches found for '{0}'.", name));
             }
         }
         else

@@ -264,7 +264,7 @@ public class DeepDungeonService : IDisposable
     {
         if (TryFindPomanderByName(pomanderName, out var pomander) && IsPomanderUsable(pomander))
         {
-            PrintChatMessage($"Using found pomander: {pomander}");
+            PrintChatMessage(Loc.F("Using found pomander: {0}", pomander));
             if (!TryGetAddonByName<AtkUnitBase>("DeepDungeonStatus", out _))
             {
                 AgentDeepDungeonStatus.Instance()->AgentInterface.Show();

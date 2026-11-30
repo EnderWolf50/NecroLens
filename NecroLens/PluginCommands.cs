@@ -32,7 +32,7 @@ public class PluginCommands : IDisposable
         CommandManager.AddHandler("/pomander",
             new CommandInfo((_, args) => DungeonService.OnPomanderCommand(args))
             {
-                HelpMessage = "Try to use the pomander with given name",
+                HelpMessage = Loc.T("Try to use the pomander with given name"),
                 ShowInHelp = true
             });
     }

@@ -11,6 +11,7 @@
 ## Changes
 
 - `NecroLens/util/DeepDungeonUtil.cs`: in `TryFindPomanderByName`, fall back to `e.Name.ToString()` when `e.Singular.ToString()` is empty. Verified against Taiwan 7.3 `sqpack` (`DeepDungeonItem`, 39 rows): all 38 non-zero rows have an empty `Singular` cell while rows 1-35 populate `Name` (e.g. row 1 `魔陶器：咒印解除`, row 20 `魔科學器：緩速`). Without this fallback, `/pomander <name>` can never match localized pomander names via the sheet on the Taiwan client. Clients whose `Singular` column is populated keep upstream behavior unchanged.
+- Taiwan Traditional Chinese interface: added `NecroLens/Data/Strings.zh-TW.resx` (all 85 neutral keys translated, so no key falls back to the Simplified Chinese `zh` resource through the `zh-TW` → `zh-Hant` → `zh` parent chain), the catalog `NecroLens/Localization/zh-TW.json` (embedded) with `NecroLens/Loc.cs` for the non-resx literals (`/pomander` help, pomander chat messages, the localization button and the debug tab's data-collection text), and the inventory `docs/zh-TW-inventory.tsv`. With the language setting on its default (client language), Dalamud's `tw` now selects `zh-TW` in `NecroLens/NecroLens.cs` and `NecroLens/Windows/ConfigWindow.cs`; the startup culture is now set right after the configuration loads, before the windows and commands are created, so the configuration window title and command help also use it. Hardcoded: the manifest `Punchline` and `Description` in `NecroLens/NecroLens.json` are written in Chinese.
 
 ## Build and package
 
@@ -47,6 +48,7 @@ Pending in the Taiwan client:
 - Verify `DeepDungeonMap` addon node lookups in `NecroLens/Model/FloorDetails.cs` (node 26 floor-number text parsing via `\d+` and node 16 passage progress image `PartId * 10`).
 - Verify pomander tracking (including double-chest pomander name display from `DeepDungeonService.PomanderNames`) and `/pomander <name>` with Traditional Chinese names (e.g. `/pomander 咒印解除`), including `DeepDungeonStatus` callback 11 execution.
 - Verify chest auto-interact and `/openchest`.
+- With Dalamud's language set to `tw` and NecroLens's language on the default, verify the configuration window (title, tabs, ESP settings, chest options, debug tab), the main window (traps, passage, floor effects, floor and respawns), trap and chest labels in the overlay, `/necrolens`, `/necrolenscfg`, `/openchest` and `/pomander` help, and the `/pomander` chat messages are Traditional Chinese, not Simplified. Switch Dalamud to English, reload the plugin, and verify they return to English.
 
 ## Rebase policy
 

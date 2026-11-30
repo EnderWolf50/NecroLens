@@ -34,11 +34,27 @@ public sealed class NecroLens : IDalamudPlugin
     public NecroLens(IDalamudPluginInterface? pluginInterface)
     {
         pluginInterface?.Create<PluginService>();
+        Loc.Init(PluginInterface);
         Plugin = this;
 
         ECommonsMain.Init(pluginInterface, this, Module.DalamudReflector);
 
         Config = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
+
+        if (Config.Language == "")
+        {
+            CultureInfo.DefaultThreadCurrentUICulture = PluginInterface.UiLanguage == "tw" ? CultureInfo.GetCultureInfo("zh-TW") : ClientState.ClientLanguage switch
+            {
+                ClientLanguage.French => CultureInfo.GetCultureInfo("fr"),
+                ClientLanguage.German => CultureInfo.GetCultureInfo("de"),
+                ClientLanguage.Japanese => CultureInfo.GetCultureInfo("ja"),
+                _ => CultureInfo.GetCultureInfo("en")
+            };
+        }
+        else
+        {
+            CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.GetCultureInfo(Config.Language);
+        }
 
         pluginCommands = new PluginCommands();
         configWindow = new ConfigWindow();
@@ -59,21 +75,6 @@ public sealed class NecroLens : IDalamudPlugin
 #endif
         PluginInterface.UiBuilder.Draw += DrawUI;
         PluginInterface.UiBuilder.OpenConfigUi += ShowConfigWindow;
-
-        if (Config.Language == "")
-        {
-            CultureInfo.DefaultThreadCurrentUICulture = ClientState.ClientLanguage switch
-            {
-                ClientLanguage.French => CultureInfo.GetCultureInfo("fr"),
-                ClientLanguage.German => CultureInfo.GetCultureInfo("de"),
-                ClientLanguage.Japanese => CultureInfo.GetCultureInfo("ja"),
-                _ => CultureInfo.GetCultureInfo("en")
-            };
-        }
-        else
-        {
-            CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.GetCultureInfo(Config.Language);
-        }
     }
 
     public void Dispose()
@@ -88,6 +89,7 @@ public sealed class NecroLens : IDalamudPlugin
         mainWindow.Dispose();
         espService.Dispose();
         deepDungeonService.Dispose();
+        Loc.Dispose();
 #if DEBUG
         espTestService.Dispose();
 #endif

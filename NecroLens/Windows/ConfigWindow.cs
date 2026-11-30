@@ -53,7 +53,7 @@ public class ConfigWindow() : Window(Strings.ConfigWindow_Title, ImGuiWindowFlag
                     Config.Save();
                     if (language.Key == "")
                     {
-                        CultureInfo.DefaultThreadCurrentUICulture = ClientState.ClientLanguage switch
+                        CultureInfo.DefaultThreadCurrentUICulture = PluginInterface.UiLanguage == "tw" ? CultureInfo.GetCultureInfo("zh-TW") : ClientState.ClientLanguage switch
                         {
                             ClientLanguage.French => CultureInfo.GetCultureInfo("fr"),
                             ClientLanguage.German => CultureInfo.GetCultureInfo("de"),
@@ -73,7 +73,7 @@ public class ConfigWindow() : Window(Strings.ConfigWindow_Title, ImGuiWindowFlag
         ImGui.Spacing();
         ImGui.SameLine();
         
-        if (ImGui.Button("Want to help with localization?"))
+        if (ImGui.Button(Loc.T("Want to help with localization?")))
             Process.Start(new ProcessStartInfo
                               { FileName = "https://crowdin.com/project/necrolens", UseShellExecute = true });
         if (ImGui.BeginTabBar("MyTabBar", ImGuiTabBarFlags.None))
@@ -109,7 +109,7 @@ public class ConfigWindow() : Window(Strings.ConfigWindow_Title, ImGuiWindowFlag
     private void DrawDebugTab()
     {
         var optInCollection = conf.OptInDataCollection;
-        if (ImGui.Checkbox("Opt-In Data Collection", ref optInCollection))
+        if (ImGui.Checkbox(Loc.T("Opt-In Data Collection"), ref optInCollection))
         {
             conf.OptInDataCollection = optInCollection;
             if (conf.OptInDataCollection && conf.UniqueId == null)
@@ -120,10 +120,10 @@ public class ConfigWindow() : Window(Strings.ConfigWindow_Title, ImGuiWindowFlag
         }
 
         ImGui.Indent(15);
-        ImGui.Text("Help me improve NecroLens by enabling data collection.\n" +
-                   "This will send information about every enemy and some other objects anonymously to my server.\n" +
-                   "It contains only enemy and object id's and names per floor and a \'party-id\' for separation.\n\n" +
-                   "Absolutely no information linking to any players or accounts will be collected.");
+        ImGui.Text(Loc.T("Help me improve NecroLens by enabling data collection.\n") +
+                   Loc.T("This will send information about every enemy and some other objects anonymously to my server.\n") +
+                   Loc.T("It contains only enemy and object id's and names per floor and a \'party-id\' for separation.\n\n") +
+                   Loc.T("Absolutely no information linking to any players or accounts will be collected."));
         ImGui.Unindent(15);
         
         ImGui.Separator();

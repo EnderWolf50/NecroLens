@@ -75,6 +75,10 @@
     </ItemGroup>
     
     <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
+
+    <ItemGroup>
       <EmbeddedResource Update="data\Strings.resx">
         <Generator>ResXFileCodeGenerator</Generator>
         <LastGenOutput>Strings.Designer.cs</LastGenOutput>

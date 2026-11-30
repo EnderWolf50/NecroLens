@@ -1,0 +1,240 @@
+id	file	line	state	priority	en	terms	zh	note
+995f6b0fc8	NecroLens/Data/Strings.resx	121	translate	P1	General		一般	
+b622633d20	NecroLens/Data/Strings.resx	124	translate	P1	ESP Settings		ESP 設定	
+7140a6d8f3	NecroLens/Data/Strings.resx	127	translate	P1	Chests	Treasure Coffer=寶箱#Addon:395:0	寶箱	
+276daec028	NecroLens/Data/Strings.resx	130	translate	P1	Open Chests	Treasure Coffer=寶箱#Addon:395:0	開啟寶箱	
+37b0203f3c	NecroLens/Data/Strings.resx	133	translate	P1	Automatically opens chest for you once you're in interaction range.\nThe plugin only tries to open a chest one time!	plugin=插件#glossary	進入互動範圍後自動為你開啟寶箱。\n插件對每個寶箱只會嘗試開啟一次！	
+381d0a599e	NecroLens/Data/Strings.resx	137	translate	P1	Open the following chests:		開啟以下寶箱：	
+2982fbb2bf	NecroLens/Data/Strings.resx	140	translate	P1	Bronze	Bronze=青銅#Addon:14894:0	青銅	
+3018411c9d	NecroLens/Data/Strings.resx	143	translate	P1	Silver	Silver=白銀#Addon:14895:0	白銀	
+96c9745d40	NecroLens/Data/Strings.resx	146	translate	P1	Gold	Gold=黃金#Addon:14896:0	黃金	
+8766d0b780	NecroLens/Data/Strings.resx	149	translate	P1	Hoards	Hoards=埋藏的寶藏#EObjName:2007543:0	埋藏的寶藏	
+b7fc61a2b1	NecroLens/Data/Strings.resx	152	translate	P1	Open unsafe chests		開啟不安全的寶箱	
+2c469dad4b	NecroLens/Data/Strings.resx	155	translate	P1	Even open chests which can be Mimics on the current floor	Mimic=擬態怪#BNpcName:2566:0	即使目前樓層的寶箱可能是擬態怪也開啟	
+3b3592ed58	NecroLens/Data/Strings.resx	158	translate	P1	NecroLens Configuration		NecroLens 設定	
+9de1b497a4	NecroLens/Data/Strings.resx	161	translate	P1	Show Player Dot	Player=玩家#Addon:973:0	顯示玩家圓點	
+2396475ac9	NecroLens/Data/Strings.resx	164	translate	P1	A little dot showing your hit box.		顯示你判定範圍的小圓點。	glossary: hit box=判定範圍
+751aabc34e	NecroLens/Data/Strings.resx	167	translate	P1	Show aggro range		顯示仇恨範圍	glossary: aggro=仇恨
+d5ddf58139	NecroLens/Data/Strings.resx	170	translate	P1	Draw sight-, proximity- and sound-range.\nSound Mobs will also have hit box.	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0	繪製視覺、接近與聲音範圍。\n聲音感知的怪物也會顯示判定範圍。	glossary: hit box=判定範圍
+30bc04d27a	NecroLens/Data/Strings.resx	174	translate	P1	Proximity and Sight		接近與視覺	
+ecd0b36b9a	NecroLens/Data/Strings.resx	177	translate	P1	Sound		聲音	
+4742091283	NecroLens/Data/Strings.resx	180	translate	P1	Show Arrow on Patrol		為巡邏怪物顯示箭頭	
+1c060a5dc1	NecroLens/Data/Strings.resx	183	translate	P1	Draw an arrow pointing in movement direction.	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0	繪製指向移動方向的箭頭。	
+c55f2dcf42	NecroLens/Data/Strings.resx	186	translate	P1	Show interaction range for coffers	Treasure Coffer=寶箱#Addon:395:0	顯示寶箱的互動範圍	
+79ffc608a7	NecroLens/Data/Strings.resx	189	translate	P1	Once you approach a treasure coffer a light circle shows up the maximum distance to open.	Treasure Coffer=寶箱#Addon:395:0	接近寶箱時，會出現一個淺色圓圈，標示可開啟的最大距離。	
+babef3c78c	NecroLens/Data/Strings.resx	192	translate	P1	Highlight the following objects once near:		接近時醒目顯示以下物件：	
+74c3a34d4b	NecroLens/Data/Strings.resx	195	translate	P1	Treasure Chests	Treasure Coffer=寶箱#Addon:395:0	寶箱	
+27ce7c0cf3	NecroLens/Data/Strings.resx	198	translate	P1	Passage		傳送點	glossary: passage=傳送點 (Cairn/Beacon of Passage across deep dungeons)
+f009ac887e	NecroLens/Data/Strings.resx	201	translate	P1	Show the following treasure coffers in the overlay:	Treasure Coffer=寶箱#Addon:395:0	在覆蓋層中顯示以下寶箱：	glossary: overlay=覆蓋層
+d3d422184d	NecroLens/Data/Strings.resx	204	translate	P1	Bronze Chests	!Bronze=青銅#Addon:14894:0;Bronze Coffer=銅寶箱#Addon:10422:0	銅寶箱	
+e9378653bc	NecroLens/Data/Strings.resx	207	translate	P1	Silver Chests	Silver Coffer=銀寶箱#Addon:10421:0	銀寶箱	
+8b4949841b	NecroLens/Data/Strings.resx	210	translate	P1	Gold Chests	Gold Coffer=金寶箱#Addon:10420:0	金寶箱	
+b7c69a2a52	NecroLens/Data/Strings.resx	213	translate	P1	Accursed Hoards	Accursed Hoard=埋藏的寶藏#EObjName:2007543:0	埋藏的寶藏	
+0059e37b1b	NecroLens/Data/Strings.resx	216	translate	P1	Automatically open in DeepDungeon	DeepDungeon=深層迷宮#Addon:2304:0	在深層迷宮中自動開啟	
+c19f90ca74	NecroLens/Data/Strings.resx	219	translate	P1	Opens the Main window when you enter a DeepDungeon.\nIt shows some handy information and quick access to Settings.	DeepDungeon=深層迷宮#Addon:2304:0	進入深層迷宮時開啟主視窗。\n主視窗會顯示一些實用資訊，並可快速進入設定。	
+bb60449e82	NecroLens/Data/Strings.resx	223	translate	P1	Enable ESP Overlay		啟用 ESP 覆蓋層	glossary: overlay=覆蓋層
+3615cc85ad	NecroLens/Data/Strings.resx	226	translate	P1	EXPERIMENTAL		實驗性	
+c374e81430	NecroLens/Data/Strings.resx	229	translate	P1	Draws the ESP overlay showing the positions of Chests, Mobs and all aggro ranges.\nYou can configure everything you want to see under ESP Settings.\nImportant: The ESP can only show objects in the games render distance.\nThis is fixed and CAN NOT be changed!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	繪製 ESP 覆蓋層，顯示寶箱、怪物的位置與所有仇恨範圍。\n可在 ESP 設定中設定要顯示的所有內容。\n重要：ESP 只能顯示遊戲繪製距離內的物件。\n此限制是固定的，無法變更！	
+387b79ff9e	NecroLens/Data/Strings.resx	235	translate	P1	Enable OpenChests		啟用開啟寶箱	
+b3d195d64f	NecroLens/Data/Strings.resx	238	translate	P1	EXPERIMENTAL FEATURE\nAutomatically opens chest for you once you're in interaction range.\nBy default it will NOT open chests which can be Mimics this set!\n\nThis feature can cause your character being stuck next to a chest!\nIf this happens disable this feature.	Mimic=擬態怪#BNpcName:2566:0	實驗性功能\n進入互動範圍後自動為你開啟寶箱。\n預設不會開啟可能是擬態怪的寶箱！\n\n此功能可能導致你的角色卡在寶箱旁！\n發生這種情況時，請停用此功能。	
+1572b4887e	NecroLens/Data/Strings.resx	246	translate	P1	Opens the main window.		開啟主視窗。	
+d907052c1e	NecroLens/Data/Strings.resx	249	translate	P1	Opens the configuration.		開啟設定。	
+6c7d066282	NecroLens/Data/Strings.resx	252	translate	P1	Traps:	Trap=陷阱#BNpcName:5042:0	陷阱：	
+89e7e3d76d	NecroLens/Data/Strings.resx	255	translate	P1	Active		作用中	
+1f1990c74e	NecroLens/Data/Strings.resx	258	translate	P1	Visible		可見	
+6241613e81	NecroLens/Data/Strings.resx	261	translate	P1	Inactive		未作用	
+5a7c8bc01f	NecroLens/Data/Strings.resx	264	translate	P1	Passage:		傳送點：	glossary: passage=傳送點
+2534a6587e	NecroLens/Data/Strings.resx	267	translate	P1	Open		開啟	
+4579ba6d1d	NecroLens/Data/Strings.resx	270	translate	P1	Closed	!Closed=關閉申請#Addon:102652:0	關閉	
+0093bedd6d	NecroLens/Data/Strings.resx	273	translate	P1	Times:		時間：	
+7f93631653	NecroLens/Data/Strings.resx	276	translate	P1	Active on next Floor	Floor=層#Addon:10405:0	下一層生效	
+015a737553	NecroLens/Data/Strings.resx	279	translate	P1	Current Floor Effects:	Floor=層#Addon:10405:0;Effects=效果#Addon:991:0	本層效果：	
+20b56a7ad0	NecroLens/Data/Strings.resx	282	translate	P1	Affluence	Affluence=寶箱增加#DeepDungeonItem:5:9	寶箱增加	suffix of Pomander of Affluence
+61ecdb4362	NecroLens/Data/Strings.resx	285	translate	P1	Flight	Flight=減少敵人#DeepDungeonItem:6:9	減少敵人	suffix of Pomander of Flight
+4a07d9ba71	NecroLens/Data/Strings.resx	288	translate	P1	Alteration	Alteration=改變敵人#DeepDungeonItem:7:9	改變敵人	suffix of Pomander of Alteration
+94406e3723	NecroLens/Data/Strings.resx	291	translate	P1	Safety	Safety=咒印解除#DeepDungeonItem:1:9	咒印解除	suffix of Pomander of Safety
+73a98e071d	NecroLens/Data/Strings.resx	294	translate	P1	Sight	Sight=全景#DeepDungeonItem:2:9	全景	suffix of Pomander of Sight
+b0b2738137	NecroLens/Data/Strings.resx	297	translate	P1	Fortune	Fortune=運氣上升#DeepDungeonItem:9:9	運氣上升	suffix of Pomander of Fortune
+cf8a7ca299	NecroLens/Data/Strings.resx	300	translate	P1	Floor: {0}	Floor=層#Addon:10405:0	層數：{0}	
+35b01addc2	NecroLens/Data/Strings.resx	303	translate	P1	Respawns: {0}		重生：{0}	
+3d143aa865	NecroLens/Data/Strings.resx	306	translate	P1	Show Aggro		顯示仇恨	glossary: aggro=仇恨
+64acb58eca	NecroLens/Data/Strings.resx	309	translate	P1	Open Chests		開啟寶箱	
+49881350c1	NecroLens/Data/Strings.resx	312	translate	P1	Toggle Open Chests respecting your settings.\n\nIMPORTANT:\nIf you're stuck near a chest and cant move anymore disable this option!		依你的設定切換開啟寶箱。\n\n重要：\n如果你卡在寶箱附近無法再移動，請停用此選項！	
+3038ddc3d5	NecroLens/Data/Strings.resx	318	translate	P1	Landmine	Landmine=地雷#Action:6275:0	地雷	
+10e0652a1e	NecroLens/Data/Strings.resx	321	translate	P1	Luring Trap	Luring Trap=誘餌陷阱#Action:6276:0	誘餌陷阱	
+2d513b2b1f	NecroLens/Data/Strings.resx	324	translate	P1	Enfeebling Trap	Enfeebling Trap=弱化陷阱#Action:6277:0	弱化陷阱	
+d243452a64	NecroLens/Data/Strings.resx	327	translate	P1	Impeding Trap	Impeding Trap=妨礙陷阱#Action:6278:0	妨礙陷阱	
+a5e7d89040	NecroLens/Data/Strings.resx	330	translate	P1	Toad Trap	Toading Trap=蛙變陷阱#Action:6279:0	蛙變陷阱	
+4864063fdb	NecroLens/Data/Strings.resx	333	translate	P1	Odder Trap	Odder Trap=獺獺陷阱#Action:11287:0	獺獺陷阱	
+cca01c11b1	NecroLens/Data/Strings.resx	336	translate	P1	Owlet Trap	Owling Trap=貓頭小鷹陷阱#Action:32375:0	貓頭小鷹陷阱	
+5835cc2b3a	NecroLens/Data/Strings.resx	339	translate	P1	Accursed Hoard	Accursed Hoard=埋藏的寶藏#EObjName:2007543:0	埋藏的寶藏	
+0cbb6acd85	NecroLens/Data/Strings.resx	342	translate	P1	Bronze Chest	bronze chest=銅寶箱#EObjName:2008381:0	銅寶箱	
+e07f973d98	NecroLens/Data/Strings.resx	345	translate	P1	Silver Chest	!Chest=儲物櫃#Addon:776:0;Silver Coffer=銀寶箱#Addon:10421:0	銀寶箱	
+38dfbfc26e	NecroLens/Data/Strings.resx	348	translate	P1	Gold Chest	!Chest=儲物櫃#Addon:776:0;Gold Coffer=金寶箱#Addon:10420:0	金寶箱	
+c437d576a9	NecroLens/Data/Strings.resx	351	translate	P1	Mimic	Mimic=擬態怪#BNpcName:2566:0	擬態怪	
+fc44dfb740	NecroLens/Data/Strings.resx	354	translate	P1	Trap	Trap=陷阱#BNpcName:5042:0	陷阱	
+8260390f3b	NecroLens/Data/Strings.resx	357	translate	P1	Try top open a Chest near to you.	!Chest=儲物櫃#Addon:776:0	嘗試開啟你附近的寶箱。	
+ba7f3df3ca	NecroLens/Data/Strings.resx	360	translate	P1	Try to open the nearest chest to you.		嘗試開啟離你最近的寶箱。	
+a1db3fb648	NecroLens/Data/Strings.resx	363	translate	P1	Extras	Extras=其他#Addon:1405:0	其他	
+1ab22d0380	NecroLens/Data/Strings.resx	366	translate	P1	Show Debug Information		顯示除錯資訊	
+78e2c0e8de	NecroLens/Data/Strings.resx	369	translate	P1	Show the ID for elements. \nPlease turn this on before you submit a bug report. \nIt helps me to identify problems faster.	ID=編號#Addon:1897:0;!Bug Report=強行採集：進行生物調查所需的修剪#Leve:1650:0	顯示各元素的編號。\n提交錯誤回報前請開啟此選項。\n這能幫助我更快找出問題。	
+8d5907aaa9	NecroLens/Data/Strings.resx	374	translate	P1	Vestige		殘跡	glossary: vestige=殘跡 (Pilgrim's Traverse object 2014759; no EObjName text)
+534fedc288	NecroLens/Data/Strings.resx	377	translate	P1	Fae Trap		妖精陷阱	glossary: fae trap=妖精陷阱 (Pilgrim's Traverse trap 2014939; no EObjName or Action text)
+e19cefa063	NecroLens/Data/Strings.resx	380	translate	P1	Language:		語言：	
+5c47a964a7	NecroLens/Data/Strings.resx	383	translate	P1	English	English=英語#Addon:4267:0	英語	
+6bbc54bfe1	NecroLens/Data/Strings.resx	386	translate	P1	German	German=德語#Addon:4268:0	德語	
+fcbd21929d	NecroLens/Data/Strings.resx	389	translate	P1	French	French=法語#Addon:4269:0	法語	
+ca6878cbbb	NecroLens/Data/Strings.resx	392	translate	P1	Japanese	Japanese=日語#Addon:4266:0	日語	
+be9c4338c6	NecroLens/Data/Strings.resx	395	translate	P1	Korean	Korean=韓語#Addon:4315:0	韓語	
+edec76f578	NecroLens/Data/Strings.resx	398	translate	P1	Chinese		中文	
+57e1d73279	NecroLens/Data/Strings.resx	401	translate	P1	Client-Language	!Client=老主顧#Addon:8813:0	用戶端語言	
+b51cc88ef5	NecroLens/Model/Configuration.cs	7	preserve	-	ReSharper			
+b3ea9c693c	NecroLens/Model/Configuration.cs	7	preserve	-	InconsistentNaming			
+b5c66b3a13	NecroLens/Model/Configuration.cs	59	preserve	-				
+4da99ab0a4	NecroLens/Model/ESPObject.cs	15	preserve	-	ReSharper			
+607824c98a	NecroLens/Model/ESPObject.cs	15	preserve	-	InconsistentNaming			
+0ba731c7cb	NecroLens/Model/ESPObject.cs	239	preserve	-				
+ab9977497e	NecroLens/Model/ESPObject.cs	240	preserve	-				
+2f75b6e6cf	NecroLens/Model/ESPObject.cs	244	preserve	-				
+92e69df126	NecroLens/Model/ESPObject.cs	245	preserve	-				
+c24647494f	NecroLens/Model/ESPObject.cs	246	preserve	-				
+00ca1c77c7	NecroLens/Model/ESPObject.cs	247	preserve	-				
+524121de38	NecroLens/Model/ESPObject.cs	248	preserve	-				
+aded65eb4c	NecroLens/Model/ESPObject.cs	249	preserve	-				
+cd153b6cf9	NecroLens/Model/ESPObject.cs	250	preserve	-				
+4f3fcec724	NecroLens/Model/ESPObject.cs	251	preserve	-				
+e4c06b50f8	NecroLens/Model/ESPObject.cs	252	preserve	-				
+497c8f6ecb	NecroLens/Model/ESPObject.cs	260	preserve	-				
+47e0c90b46	NecroLens/Model/ESPObject.cs	264	preserve	-				
+3691a9e82a	NecroLens/Model/ESPObject.cs	266	preserve	-				
+ab6cc02fa4	NecroLens/Model/ESPObject.cs	269	preserve	-	 			
+4798f4b62c	NecroLens/Model/ESPObject.cs	286	preserve	-	 - 			
+390fdf81a6	NecroLens/Model/ESPObject.cs	286	preserve	-	0.0			
+c35d94ecca	NecroLens/Model/ESPObject.cs	287	preserve	-				
+35efc67a61	NecroLens/Model/ESPObject.cs	293	preserve	-	\nD:			
+47cf543d2b	NecroLens/Model/ESPObject.cs	294	preserve	-	 N:			
+798d93cb95	NecroLens/Model/FloorDetails.cs	34	parser	-	\\d+			
+a7d7424e1f	NecroLens/Model/FloorDetails.cs	53	log	-	NextFloor: {0}			
+5cf1a3eef5	NecroLens/Model/FloorDetails.cs	82	preserve	-	DeepDungeonMap			
+da32e89269	NecroLens/Model/FloorDetails.cs	88	log	-	Floor number mismatch - adjusting			
+430d57269f	NecroLens/Model/FloorDetails.cs	98	preserve	-	DeepDungeonMap			
+b2c8330c08	NecroLens/Model/FloorDetails.cs	110	log	-	Pomander ID: {0}			
+015d6ad2a4	NecroLens/Model/FloorDetails.cs	223	log	-	Sending Data: \n			
+2d83ce127a	NecroLens/Model/FloorDetails.cs	230	preserve	-	https://necrolens.jusrv.de/api/import2			
+2674f02faa	NecroLens/Model/FloorDetails.cs	231	internal-id	-	application/json			
+d8300a97aa	NecroLens/Model/FloorDetails.cs	235	log	-	Failed to send data to server			
+fac24bcb8a	NecroLens/Model/MobInfo.cs	5	preserve	-	ReSharper			
+953e9927e9	NecroLens/Model/MobInfo.cs	5	preserve	-	InconsistentNaming			
+6fa9c09848	NecroLens/NecroLens.cs	16	preserve	-	ReSharper			
+e83ea2b5fc	NecroLens/NecroLens.cs	16	preserve	-	ClassNeverInstantiated.Global			
+5d1498fc63	NecroLens/NecroLens.cs	17	preserve	-	ReSharper			
+c4694c5c95	NecroLens/NecroLens.cs	17	preserve	-	UnusedType.Global			
+62d8d3b35f	NecroLens/NecroLens.cs	18	preserve	-	ReSharper			
+b1fb52431a	NecroLens/NecroLens.cs	18	preserve	-	InconsistentNaming			
+f0cc6bc1d1	NecroLens/NecroLens.cs	28	preserve	-	NecroLens			
+34c963f9a3	NecroLens/NecroLens.cs	44	parser	-				
+c048525f62	NecroLens/NecroLens.cs	46	parser	-	tw			
+513ca345d6	NecroLens/NecroLens.cs	46	internal-id	-	zh-TW			
+a8cefc87c0	NecroLens/NecroLens.cs	48	internal-id	-	fr			
+bbc50199a0	NecroLens/NecroLens.cs	49	internal-id	-	de			
+b294e9fb2f	NecroLens/NecroLens.cs	50	internal-id	-	ja			
+4823241d7e	NecroLens/NecroLens.cs	51	internal-id	-	en			
+1cbac2128b	NecroLens/NecroLens.json	4	hardcoded	P0	A true Necromancer always know the DeepDungeon ... everyone else just uses a high tech!	DeepDungeon=深層迷宮#Addon:2304:0	真正的死靈法師總是了解深層迷宮……其他人只是用高科技！	
+f823afa31c	NecroLens/NecroLens.json	5	hardcoded	P0	DeepDungeon Helper. Radar for Mobs, Aggro, Sight and everything else.	DeepDungeon=深層迷宮#Addon:2304:0	深層迷宮輔助工具。怪物、仇恨、視覺與其他一切的雷達。	glossary: aggro=仇恨
+1b9ec323b6	NecroLens/PluginCommands.cs	11	preserve	-	/necrolens			
+6a613e6f20	NecroLens/PluginCommands.cs	18	preserve	-	/necrolenscfg			
+c4b53bb0c0	NecroLens/PluginCommands.cs	25	preserve	-	/openchest			
+eb108f3708	NecroLens/PluginCommands.cs	32	preserve	-	/pomander			
+318f17c8f7	NecroLens/PluginCommands.cs	35	translate	P0	Try to use the pomander with given name		嘗試使用指定名稱的魔陶器	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+95b8a7968a	NecroLens/PluginCommands.cs	42	preserve	-	/necrolens			
+facf99744b	NecroLens/PluginCommands.cs	43	preserve	-	/necrolenscfg			
+0fb6205d6a	NecroLens/PluginCommands.cs	44	preserve	-	/openchest			
+656fafaa5a	NecroLens/PluginCommands.cs	45	preserve	-	/pomander			
+a2578c581e	NecroLens/Service/DeepDungeonService.cs	35	internal-id	-	E8 ?? ?? ?? ?? 0F B7 0B 83 E9 64			
+b5b9c31871	NecroLens/Service/DeepDungeonService.cs	40	internal-id	-	E8 ?? ?? ?? ?? E9 ?? ?? ?? ?? 0F B6 47 28			
+0bf9b3f8c2	NecroLens/Service/DeepDungeonService.cs	91	log	-	Entering ContentID {0}			
+5f5f21a309	NecroLens/Service/DeepDungeonService.cs	114	log	-	ContentID {0} - Exiting			
+6c322ca331	NecroLens/Service/DeepDungeonService.cs	129	log	-	Failsafe exit			
+573df1ba8b	NecroLens/Service/DeepDungeonService.cs	267	translate	P0	Using found pomander: {0}		使用找到的魔陶器：{0}	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+86eb9dab8c	NecroLens/Service/DeepDungeonService.cs	268	preserve	-	DeepDungeonStatus			
+d703843657	NecroLens/Service/DeepDungeonService.cs	273	preserve	-	DeepDungeonStatus			
+dadab8cdf2	NecroLens/Service/DeepDungeonService.cs	277	preserve	-	DeepDungeonStatus			
+fe3e07d412	NecroLens/Service/ESPService.cs	17	preserve	-	ReSharper			
+a8333d18cf	NecroLens/Service/ESPService.cs	17	preserve	-	InconsistentNaming			
+9db04a3028	NecroLens/Service/ESPService.cs	26	log	-	ESP Service loading...			
+68c9fb3d82	NecroLens/Service/ESPService.cs	42	log	-	ESP Service unloaded			
+8def08b71f	NecroLens/Service/ESPService.cs	179	log	-	Unable to process AggroType {0}			
+5a89fab0e3	NecroLens/Service/ESPTestService.cs	14	preserve	-	ReSharper			
+99919ecc12	NecroLens/Service/ESPTestService.cs	14	preserve	-	InconsistentNaming			
+972740509e	NecroLens/Service/MobInfoService.cs	29	log	-	Loading Mob infos...			
+e570008988	NecroLens/Service/MobInfoService.cs	32	preserve	-	data/allMobs.json			
+db4860ed7e	NecroLens/Service/MobInfoService.cs	36	log	-	Unable to load MobInfo!			
+e5f70cc7df	NecroLens/Service/MobInfoService.cs	44	log	-	Mob infos empty. Retry backup method.			
+f717db386a	NecroLens/Service/MobInfoService.cs	46	preserve	-	https://raw.githubusercontent.com/Jukkales/NecroLens/main/NecroLens/Data/allMobs.json			
+5c75ee1700	NecroLens/Service/MobInfoService.cs	58	log	-	Unable to load MobInfo from backup location! Panic!			
+8197627f90	NecroLens/Service/MobInfoService.cs	63	log	-	Unable to load MobInfo from backup location! Panic!			
+15590a7e9d	NecroLens/Service/MobInfoService.cs	68	log	-	Loaded infos for {0} mobs!			
+8e1cbbddb2	NecroLens/Service/MobInfoService.cs	88	log	-	Unable to load MobInfo file {0}!			
+ed8863637e	NecroLens/Windows/ConfigWindow.cs	25	preserve	-				
+45650f38a1	NecroLens/Windows/ConfigWindow.cs	26	internal-id	-	de			
+4d74f2f469	NecroLens/Windows/ConfigWindow.cs	27	internal-id	-	en			
+da40fd0b12	NecroLens/Windows/ConfigWindow.cs	28	internal-id	-	fr			
+5e64ffe7f7	NecroLens/Windows/ConfigWindow.cs	29	internal-id	-	ja			
+d633fa86d6	NecroLens/Windows/ConfigWindow.cs	30	internal-id	-	zh			
+f0b31fffea	NecroLens/Windows/ConfigWindow.cs	31	internal-id	-	ko			
+b5cb996527	NecroLens/Windows/ConfigWindow.cs	45	internal-id	-				
+81cf1f67a6	NecroLens/Windows/ConfigWindow.cs	54	parser	-				
+e77a12fece	NecroLens/Windows/ConfigWindow.cs	56	parser	-	tw			
+a878a9c4b1	NecroLens/Windows/ConfigWindow.cs	56	internal-id	-	zh-TW			
+01bede0dfe	NecroLens/Windows/ConfigWindow.cs	58	internal-id	-	fr			
+a3f9715a25	NecroLens/Windows/ConfigWindow.cs	59	internal-id	-	de			
+52c9550a71	NecroLens/Windows/ConfigWindow.cs	60	internal-id	-	ja			
+9c7468fea8	NecroLens/Windows/ConfigWindow.cs	61	internal-id	-	en			
+2d05f761df	NecroLens/Windows/ConfigWindow.cs	76	translate	P1	Want to help with localization?		想協助在地化嗎？	
+83e14031a3	NecroLens/Windows/ConfigWindow.cs	78	preserve	-	https://crowdin.com/project/necrolens			
+23b91dd40a	NecroLens/Windows/ConfigWindow.cs	79	internal-id	-	MyTabBar			
+a9690707c2	NecroLens/Windows/ConfigWindow.cs	112	translate	P2	Opt-In Data Collection	!Collection=重要物品#Addon:12790:0	選擇加入資料收集	
+2591d665b2	NecroLens/Windows/ConfigWindow.cs	123	translate	P2	Help me improve NecroLens by enabling data collection.\n		啟用資料收集，幫助我改進 NecroLens。\n	
+4c647759c3	NecroLens/Windows/ConfigWindow.cs	124	translate	P2	This will send information about every enemy and some other objects anonymously to my server.\n		這會將每個敵人與部分其他物件的資訊匿名傳送到我的伺服器。\n	
+c1dba46bee	NecroLens/Windows/ConfigWindow.cs	125	translate	P2	It contains only enemy and object id's and names per floor and a 'party-id' for separation.\n\n		其中只包含每層的敵人與物件 ID、名稱，以及用於區分的 'party-id'。\n\n	
+1e9f68decd	NecroLens/Windows/ConfigWindow.cs	126	translate	P2	Absolutely no information linking to any players or accounts will be collected.		絕不會收集任何可連結到玩家或帳號的資訊。	
+469ca3d424	NecroLens/Windows/ConfigWindow.cs	212	internal-id	-				
+66997f7dc8	NecroLens/Windows/ConfigWindow.cs	307	internal-id	-				
+fa8d17ad16	NecroLens/Windows/ConfigWindow.cs	322	internal-id	-				
+e054b84fdc	NecroLens/Windows/ConfigWindow.cs	344	internal-id	-				
+8a651ab44b	NecroLens/Windows/ConfigWindow.cs	359	internal-id	-				
+cdaa032111	NecroLens/Windows/ConfigWindow.cs	374	internal-id	-				
+d3bef0d3da	NecroLens/Windows/ConfigWindow.cs	389	internal-id	-				
+a8d702e4d9	NecroLens/Windows/MainWindow.cs	17	preserve	-	NecroLens			
+e9bec62335	NecroLens/Windows/MainWindow.cs	34	preserve	-	(?)			
+8f0d48e318	NecroLens/Windows/MainWindow.cs	47	internal-id	-	mm\\:ss			
+7b78b6678e	NecroLens/Windows/MainWindow.cs	91	preserve	-	({0}%)			
+9155b6437f	NecroLens/Windows/MainWindow.cs	98	preserve	-	000:			
+3cfcbfde07	NecroLens/Windows/MainWindow.cs	131	preserve	-	(+)			
+bc9f8e7a57	NecroLens/util/DeepDungeonContentInfo.cs	7	preserve	-	ReSharper			
+72d999e2f7	NecroLens/util/DeepDungeonContentInfo.cs	7	preserve	-	ClassNeverInstantiated.Global			
+b44488d30a	NecroLens/util/DeepDungeonUtil.cs	12	preserve	-	ReSharper			
+a8072fe2b8	NecroLens/util/DeepDungeonUtil.cs	12	preserve	-	PatternIsRedundant			
+0a74e63b1e	NecroLens/util/DeepDungeonUtil.cs	13	preserve	-	ReSharper			
+7a9494fe59	NecroLens/util/DeepDungeonUtil.cs	13	preserve	-	InconsistentNaming			
+8e4cd678d0	NecroLens/util/DeepDungeonUtil.cs	30	translate	P0	Can only be used in DeepDungeon	DeepDungeon=深層迷宮#Addon:2304:0	只能在深層迷宮中使用	
+93860a2115	NecroLens/util/DeepDungeonUtil.cs	43	translate	P0	Unable to use: Item Penalty active	Item Penalty=禁止使用道具#Status:1094:0	無法使用：禁止使用道具生效中	
+2b4c3ab1bb	NecroLens/util/DeepDungeonUtil.cs	68	translate	P0	Unable to use: Pomander not usable in current Deep Dungeon	Deep Dungeon=深層迷宮#Addon:2304:0	無法使用：此魔陶器無法在目前的深層迷宮中使用	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+f7a053d5f7	NecroLens/util/DeepDungeonUtil.cs	80	translate	P0	Define a pomander name like '/pomander Safety' or even a part of the name like '/pomander saf'		請指定魔陶器名稱，例如 '/pomander Safety'，也可以只輸入名稱的一部分，例如 '/pomander saf'	glossary: pomander=魔陶器 (prefix of DeepDungeonItem:1:9 魔陶器：咒印解除)
+c8f692508a	NecroLens/util/DeepDungeonUtil.cs	97	translate	P0	Multiple matches found for '{0}' please be more specific.		找到多個符合 '{0}' 的結果，請輸入更精確的名稱。	
+c503a1ad00	NecroLens/util/DeepDungeonUtil.cs	104	translate	P0	No matches found for '{0}'.		找不到符合 '{0}' 的結果。	
+7f5443a9c4	NecroLens/util/DeepDungeonUtil.cs	135	preserve	-	[NecroLens] 			
+7ebed0c627	NecroLens/util/ESPUtils.cs	12	preserve	-	ReSharper			
+445994513c	NecroLens/util/ESPUtils.cs	12	preserve	-	InconsistentNaming			
+9f036e6a13	NecroLens/util/ESPUtils.cs	39	preserve	-	\n			
+40ce5a3aea	NecroLensDataTools/DbNpcName.cs	5	preserve	-	ReSharper			
+cb78fb2996	NecroLensDataTools/DbNpcName.cs	5	preserve	-	InconsistentNaming			
+a9dc4711c2	NecroLensDataTools/DbNpcName.cs	6	preserve	-	ReSharper			
+d34c3a22a2	NecroLensDataTools/DbNpcName.cs	6	preserve	-	ClassNeverInstantiated.Global			
+4c46e63d78	NecroLensDataTools/DbNpcName.cs	9	preserve	-				
+8580a8f75a	NecroLensDataTools/Program.cs	8	preserve	-	ReSharper			
+2f6989c684	NecroLensDataTools/Program.cs	8	preserve	-	InconsistentNaming			
+bc8d82c28e	NecroLensDataTools/Program.cs	9	preserve	-	ReSharper			
+80e2a52aa3	NecroLensDataTools/Program.cs	9	preserve	-	ClassNeverInstantiated.Global			
+3cf0cc0aac	NecroLensDataTools/Program.cs	14	internal-id	-	../../../../Data/deepDungeonMobDatabase.xlsx			
+c7a86bfe64	NecroLensDataTools/Program.cs	63	preserve	-	../../../../../NecroLens/Data/allMobs.json			
