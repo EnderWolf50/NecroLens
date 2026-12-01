@@ -193,11 +193,11 @@ a3f9715a25	NecroLens/Windows/ConfigWindow.cs	59	internal-id	-	de
 2d05f761df	NecroLens/Windows/ConfigWindow.cs	76	translate	P1	Want to help with localization?		想協助在地化嗎？	
 83e14031a3	NecroLens/Windows/ConfigWindow.cs	78	preserve	-	https://crowdin.com/project/necrolens			
 23b91dd40a	NecroLens/Windows/ConfigWindow.cs	79	internal-id	-	MyTabBar			
-a9690707c2	NecroLens/Windows/ConfigWindow.cs	112	translate	P2	Opt-In Data Collection	!Collection=重要物品#Addon:12790:0	選擇加入資料收集	
-2591d665b2	NecroLens/Windows/ConfigWindow.cs	123	translate	P2	Help me improve NecroLens by enabling data collection.\n		啟用資料收集，幫助我改進 NecroLens。\n	
-4c647759c3	NecroLens/Windows/ConfigWindow.cs	124	translate	P2	This will send information about every enemy and some other objects anonymously to my server.\n		這會將每個敵人與部分其他物件的資訊匿名傳送到我的伺服器。\n	
-c1dba46bee	NecroLens/Windows/ConfigWindow.cs	125	translate	P2	It contains only enemy and object id's and names per floor and a 'party-id' for separation.\n\n		其中只包含每層的敵人與物件 ID、名稱，以及用於區分的 'party-id'。\n\n	
-1e9f68decd	NecroLens/Windows/ConfigWindow.cs	126	translate	P2	Absolutely no information linking to any players or accounts will be collected.		絕不會收集任何可連結到玩家或帳號的資訊。	
+a9690707c2	NecroLens/Windows/ConfigWindow.cs	112	translate	P1	Opt-In Data Collection	!Collection=重要物品#Addon:12790:0	選擇加入資料收集	
+2591d665b2	NecroLens/Windows/ConfigWindow.cs	123	translate	P1	Help me improve NecroLens by enabling data collection.\n		啟用資料收集，幫助我改進 NecroLens。\n	
+4c647759c3	NecroLens/Windows/ConfigWindow.cs	124	translate	P1	This will send information about every enemy and some other objects anonymously to my server.\n		這會將每個敵人與部分其他物件的資訊匿名傳送到我的伺服器。\n	
+c1dba46bee	NecroLens/Windows/ConfigWindow.cs	125	translate	P1	It contains only enemy and object id's and names per floor and a 'party-id' for separation.\n\n		其中只包含每層的敵人與物件 ID、名稱，以及用於區分的 'party-id'。\n\n	
+1e9f68decd	NecroLens/Windows/ConfigWindow.cs	126	translate	P1	Absolutely no information linking to any players or accounts will be collected.		絕不會收集任何可連結到玩家或帳號的資訊。	
 469ca3d424	NecroLens/Windows/ConfigWindow.cs	212	internal-id	-				
 66997f7dc8	NecroLens/Windows/ConfigWindow.cs	307	internal-id	-				
 fa8d17ad16	NecroLens/Windows/ConfigWindow.cs	322	internal-id	-				
